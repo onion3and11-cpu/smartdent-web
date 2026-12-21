@@ -1,0 +1,10 @@
+{
+  "name": "smartdent-ops",
+  "private": true,
+  "type": "module",
+  "description": "SmartDent 後台排程工作（GitHub Actions 使用，網站不會載入）",
+  "dependencies": {
+    "firebase-admin": "^13.6.0",
+    "nodemailer": "^6.9.16"
+  }
+}

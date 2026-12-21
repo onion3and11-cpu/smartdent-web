@@ -1,0 +1,36 @@
+# SmartDent 帳號註銷：每天台灣時間 03:17 自動處理已滿 7 天的申請，刪除後寄信通知本人。
+# 需要的 Secrets（Settings → Secrets and variables → Actions）：
+#   SD_ADMIN_KEY   權限縮小的服務帳戶金鑰（整個 JSON 內容）
+#   SD_MAIL_USER   寄件 Gmail 帳號
+#   SD_MAIL_PASS   該 Gmail 的應用程式密碼
+name: account-closures
+on:
+  schedule:
+    - cron: '17 19 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: account-closures
+  cancel-in-progress: false
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: ops
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 安裝套件
+        working-directory: ops
+        run: npm install --no-audit --no-fund --omit=dev
+      - name: 處理到期的註銷申請
+        working-directory: ops
+        env:
+          SD_ADMIN_KEY: ${{ secrets.SD_ADMIN_KEY }}
+          SD_MAIL_USER: ${{ secrets.SD_MAIL_USER }}
+          SD_MAIL_PASS: ${{ secrets.SD_MAIL_PASS }}
+        run: node auto-close.mjs
