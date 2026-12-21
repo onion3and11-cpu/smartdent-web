@@ -60,7 +60,9 @@ async function main(){
  const {getAuth}=await import('firebase-admin/auth')
  const nodemailer=(await import('nodemailer')).default
  const need=k=>{const v=process.env[k];if(!v)throw Error('缺少 GitHub Secret：'+k);return v}
- const key=JSON.parse(need('SD_ADMIN_KEY'))
+ let key
+ try{key=JSON.parse(need('SD_ADMIN_KEY'))}
+ catch(e){if(/缺少/.test(e.message))throw e;throw Error('SD_ADMIN_KEY 不是金鑰 JSON。請用記事本打開下載的 .json 檔，從第一個 { 到最後一個 } 整份貼上。')}
  if(key.project_id!=='smartdent-7a0c9')throw Error('金鑰不屬於 smartdent-7a0c9。')
  const from=need('SD_MAIL_USER'),pass=need('SD_MAIL_PASS')
  const mailer=nodemailer.createTransport({host:'smtp.gmail.com',port:465,secure:true,auth:{user:from,pass}})

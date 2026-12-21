@@ -23,7 +23,7 @@ jobs:
           sparse-checkout: ops
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
       - name: 安裝套件
         working-directory: ops
         run: npm install --no-audit --no-fund --omit=dev
