@@ -1,0 +1,38 @@
+[
+{
+"voice": "zundamon",
+"id": "09mi54dqgod",
+"text": "下排前牙",
+"heard": "下派前衙",
+"score": 1.0,
+"sec": 1.29,
+"turns": 3
+},
+{
+"voice": "zundamon",
+"id": "1hty4s0wk03",
+"text": "刷牙",
+"heard": "刷牙",
+"score": 1.0,
+"sec": 0.77,
+"turns": 3
+},
+{
+"voice": "zundamon",
+"id": "1f3llvsnb75",
+"text": "已排好六區",
+"heard": "一胎好溜去",
+"score": 0.8,
+"sec": 1.34,
+"turns": 15
+},
+{
+"voice": "zundamon",
+"id": "0ektho5iscu",
+"text": "刷牙教室",
+"heard": "刷牙教室",
+"score": 1.0,
+"sec": 1.28,
+"turns": 2
+}
+]
