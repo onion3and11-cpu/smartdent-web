@@ -1,0 +1,578 @@
+[
+{
+"voice": "zundamon",
+"id": "078s33q40nw",
+"text": "左上後牙，外側，刷刷刷！",
+"heard": "左上后牙外侧刷刷刷",
+"score": 1.0,
+"sec": 3.12,
+"turns": 4
+},
+{
+"voice": "zundamon",
+"id": "20m5hlh53cs",
+"text": "上排前牙，內側，刷刷刷！",
+"heard": "上排前衙内侧刷刷刷",
+"score": 1.0,
+"sec": 3.65,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "11u6f56kicr",
+"text": "右上後牙，咬合面，刷刷刷！",
+"heard": "有上厚牙 要喝面耍耍耍",
+"score": 1.0,
+"sec": 3.36,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1kx9fec0aw3",
+"text": "下排前牙，刷刷刷！",
+"heard": "下排牽牙刷刷刷",
+"score": 1.0,
+"sec": 2.34,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "1jm5exzjdai",
+"text": "右下後牙",
+"heard": "有下厚雅",
+"score": 1.0,
+"sec": 1.23,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "105duut2zzz",
+"text": "太棒了！",
+"heard": "太棒了",
+"score": 1.0,
+"sec": 0.9,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0qnk268qbnj",
+"text": "接下來是左上後牙，咬合面，慢慢刷就好",
+"heard": "接下来是左上后呀要和面慢慢刷就好",
+"score": 0.938,
+"sec": 4.93,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "0apn9gsfwp1",
+"text": "接下來是右上後牙，慢慢刷就好",
+"heard": "接下来是右上后牙慢慢杀就好",
+"score": 0.923,
+"sec": 3.97,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "0g01uvy34f8",
+"text": "我們慢慢開始，左下後牙",
+"heard": "我們慢慢開始左下後牙",
+"score": 1.0,
+"sec": 2.78,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1nmk30zh67u",
+"text": "接下來是下排前牙，外側，慢慢刷就好",
+"heard": "接下来是下排前衙外套慢慢刷就好",
+"score": 0.933,
+"sec": 4.69,
+"turns": 4
+},
+{
+"voice": "zundamon",
+"id": "266xbqiq108",
+"text": "接下來是右下後牙，內側，慢慢刷就好",
+"heard": "接下来是优下厚牙内侧慢慢刷就好",
+"score": 1.0,
+"sec": 4.82,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "22jikjfz5f2",
+"text": "左上後牙，內側",
+"heard": "左上后牙内侧",
+"score": 1.0,
+"sec": 1.6,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "04pt0d65rlz",
+"text": "右上後牙，內側",
+"heard": "右上後牙,內側",
+"score": 1.0,
+"sec": 2.19,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1k531cegpew",
+"text": "下排前牙，內側",
+"heard": "下排前衙内侧",
+"score": 1.0,
+"sec": 2.39,
+"turns": 4
+},
+{
+"voice": "zundamon",
+"id": "29tt3922gal",
+"text": "這次練習結束了",
+"heard": "这次练习结束了",
+"score": 1.0,
+"sec": 1.5,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "27j5ho5e1z6",
+"text": "上排前牙，第2區",
+"heard": "上排前压 第二去",
+"score": 1.0,
+"sec": 2.39,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "11p1hnuq8b3",
+"text": "我是牙寶，我們一起把六個牙區刷得亮晶晶！",
+"heard": "我是牙宝我们一起把六个牙齿刷得亮晶晶",
+"score": 0.944,
+"sec": 3.85,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0im2op1z7me",
+"text": "我先刷一遍，再請大人幫我刷一遍",
+"heard": "我先刷一遍,再请大人帮我刷一遍",
+"score": 1.0,
+"sec": 2.92,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0bmmhm959jp",
+"text": "最近7天，已有3天記下刷牙時間",
+"heard": "最近七天 已有三天即下刷牙事件",
+"score": 1.0,
+"sec": 3.53,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "15036ugjjzn",
+"text": "我記得刷過1個地方，共6個",
+"heard": "我记得刷过一个地方拱六个",
+"score": 1.0,
+"sec": 2.59,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0pgfvvvj3mw",
+"text": "牙寶的任務",
+"heard": "牙报的任务",
+"score": 1.0,
+"sec": 1.26,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "2g740bgdmsm",
+"text": "晚上",
+"heard": "晚上",
+"score": 1.0,
+"sec": 0.7,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1nlk4hm9vkc",
+"text": "離開展示",
+"heard": "离开战士",
+"score": 1.0,
+"sec": 1.33,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0xw7aukez4m",
+"text": "和家人一起看看我的小任務",
+"heard": "和家人一起看看我的小任务",
+"score": 1.0,
+"sec": 2.83,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1hty4s0wk03",
+"text": "刷牙",
+"heard": "说呀",
+"score": 0.5,
+"sec": 0.73,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "04q9aejexm3",
+"text": "刷完後，請大人一起記下時間",
+"heard": "稍晚后,请大人一起记下时间",
+"score": 0.917,
+"sec": 3.15,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0hkumzmgasq",
+"text": "平均時間",
+"heard": "平均时间",
+"score": 1.0,
+"sec": 1.28,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0y37fg871p7",
+"text": "今日",
+"heard": "進入",
+"score": 0.5,
+"sec": 1.1,
+"turns": 5
+},
+{
+"voice": "zundamon",
+"id": "07gaeixcttt",
+"text": "個人檔案及設定",
+"heard": "个人档案及设定",
+"score": 1.0,
+"sec": 1.81,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "22extvbe716",
+"text": "記下我的刷牙時間",
+"heard": "记下我的刷牙时间",
+"score": 1.0,
+"sec": 1.62,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "166qwoa058q",
+"text": "分鐘",
+"heard": "喧囂",
+"score": 0.0,
+"sec": 0.8,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "13yr3zjfhcr",
+"text": "儲存紀錄",
+"heard": "儲存紀錄",
+"score": 1.0,
+"sec": 1.24,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1izjswrizpl",
+"text": "和大人一起",
+"heard": "和大人一起",
+"score": 1.0,
+"sec": 1.37,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "09gr97hm5tz",
+"text": "早上、晚上各一顆",
+"heard": "早上晚上各一刻",
+"score": 1.0,
+"sec": 1.71,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1f3llvsnb75",
+"text": "已排好六區",
+"heard": "一二好六七",
+"score": 0.6,
+"sec": 1.38,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0davv8xp6az",
+"text": "下排優先",
+"heard": "下排有限",
+"score": 1.0,
+"sec": 1.27,
+"turns": 4
+},
+{
+"voice": "zundamon",
+"id": "0zc1wa9nsli",
+"text": "從這裡開始",
+"heard": "从这里开始",
+"score": 1.0,
+"sec": 1.05,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1ijh63xg8tu",
+"text": "在牙圖上找出右下後牙",
+"heard": "在牙图上找图右下后牙",
+"score": 0.9,
+"sec": 2.32,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1opa61v15tq",
+"text": "力道調整",
+"heard": "離道調整",
+"score": 1.0,
+"sec": 1.15,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0xv0876v7v5",
+"text": "把這一區走完右下後牙，依紀錄建議",
+"heard": "把这一曲走完由下后雅一记录建议",
+"score": 1.0,
+"sec": 3.88,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1qgz7dkdkoo",
+"text": "從標記找到牙區",
+"heard": "从标记找到牙区",
+"score": 1.0,
+"sec": 1.6,
+"turns": 6
+},
+{
+"voice": "zundamon",
+"id": "1irv80jpmfk",
+"text": "邀請碼只用來連結家人，不能用牙刷編號取代",
+"heard": "邀请马只用来连接家人不能用牙刷编号取代",
+"score": 1.0,
+"sec": 4.03,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "02m212hui41",
+"text": "清空後儲存即可關閉",
+"heard": "清空后 储存即可关闭",
+"score": 1.0,
+"sec": 2.38,
+"turns": 4
+},
+{
+"voice": "zundamon",
+"id": "01osplxpdvi",
+"text": "下面的門牙，靠舌頭那面也要刷",
+"heard": "下面的门牙靠舌头那边也要刷",
+"score": 0.923,
+"sec": 3.38,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "0gdu610wb9b",
+"text": "這裡我有刷",
+"heard": "这里我有刷",
+"score": 1.0,
+"sec": 1.06,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "2cxgidl2h09",
+"text": "做到了！",
+"heard": "做到了",
+"score": 1.0,
+"sec": 0.72,
+"turns": 6
+},
+{
+"voice": "zundamon",
+"id": "26mp8e12ijw",
+"text": "先選要練習的牙區，再依畫面提示操作手動牙刷",
+"heard": "先选要练习的牙区在一画面提示操作手动牙霜",
+"score": 0.95,
+"sec": 4.62,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1xnxhhre6ih",
+"text": "出現力道提醒時，試著放輕手上的壓力",
+"heard": "出现力道提醒时试着放轻手上的压力",
+"score": 0.938,
+"sec": 4.09,
+"turns": 3
+},
+{
+"voice": "zundamon",
+"id": "25n1jiaofyw",
+"text": "滑桿只用來練習看懂提示，無法量測實際力道",
+"heard": "滑桿只用来练习 看懂提示无法量测实积力的",
+"score": 0.947,
+"sec": 4.5,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0iat4b4t1ms",
+"text": "點孩子姓名，查看兒童口腔、刷牙時間、週報與教案進度",
+"heard": "眼孩子姓名查看儿童口腔刷牙时间诛报与交安进度",
+"score": 0.909,
+"sec": 5.6,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "1oysk9ck913",
+"text": "留空即可關閉",
+"heard": "留空即刻关闭",
+"score": 1.0,
+"sec": 1.72,
+"turns": 5
+},
+{
+"voice": "zundamon",
+"id": "0ebz1qwiomn",
+"text": "尚未綁定",
+"heard": "上位綁定",
+"score": 1.0,
+"sec": 1.17,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "0jamhdep9x3",
+"text": "牙刷編號",
+"heard": "丫刷编号",
+"score": 1.0,
+"sec": 1.12,
+"turns": 4
+},
+{
+"voice": "zundamon",
+"id": "00gnycitsb5",
+"text": "返回家庭摘要",
+"heard": "把回家停摘要",
+"score": 0.833,
+"sec": 1.44,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "121hq9i2mqt",
+"text": "返回綁定",
+"heard": "返回榜定",
+"score": 1.0,
+"sec": 1.05,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "29v81v85b1i",
+"text": "六區引導",
+"heard": "六取引導",
+"score": 1.0,
+"sec": 1.07,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "0iere4p6004",
+"text": "刷後自我檢查",
+"heard": "刷后紫卧检查",
+"score": 1.0,
+"sec": 1.66,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "232tsyh8s2v",
+"text": "待複查，右下後牙左下後牙未拍清，可稍後查看",
+"heard": "待复查,右下后牙,左下后牙未拍清,可稍后查看",
+"score": 1.0,
+"sec": 5.29,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0182ueoksxw",
+"text": "時間未到",
+"heard": "时间味道",
+"score": 1.0,
+"sec": 0.98,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1txdnswcjwi",
+"text": "標記無法確認有牙菌斑",
+"heard": "遼寄無法確認有牙軍斑",
+"score": 0.9,
+"sec": 2.21,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "05d1nseun38",
+"text": "分享今日摘要",
+"heard": "分享今日摘药",
+"score": 1.0,
+"sec": 1.43,
+"turns": 5
+},
+{
+"voice": "zundamon",
+"id": "1qziv6dk255",
+"text": "我的今日進度",
+"heard": "我的今日禁堵",
+"score": 1.0,
+"sec": 1.3,
+"turns": 5
+},
+{
+"voice": "zundamon",
+"id": "1mf150dcz76",
+"text": "模擬力道適中",
+"heard": "模擬力道适中",
+"score": 1.0,
+"sec": 1.3,
+"turns": 4
+},
+{
+"voice": "zundamon",
+"id": "18n2pl6fxgo",
+"text": "依自己的順序在牙圖上走過六區，換區時比較容易記得下一步",
+"heard": "你自己的顺序在牙徒上走过六区换区时比较容易记得下一步",
+"score": 0.962,
+"sec": 5.69,
+"turns": 1
+}
+]
