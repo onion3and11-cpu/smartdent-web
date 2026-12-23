@@ -10,7 +10,7 @@ concurrency:
   group: voice-build
   cancel-in-progress: true
 env:
-  SD_LIMIT: '6'
+  SD_LIMIT: '0'
 jobs:
   zundamon:
     runs-on: ubuntu-22.04
@@ -23,7 +23,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.10'}
+      - name: 還有沒有沒錄的句子
+        id: todo
+        run: python tool/pending.py zundamon >> "$GITHUB_OUTPUT"
       - name: 下載 Voiceger 與模型
+        if: steps.todo.outputs.left != '0'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg cmake libsndfile1
           GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/zunzun999/voiceger_v2 vg
@@ -42,9 +46,10 @@ jobs:
           curl -fsSL --retry 5 -o g2pw.zip https://huggingface.co/XXXXRT/GPT-SoVITS-Pretrained/resolve/main/G2PWModel.zip
           unzip -q -o g2pw.zip -d vg/GPT-SoVITS/GPT_SoVITS/text && ls vg/GPT-SoVITS/GPT_SoVITS/text/G2PWModel
       - name: 錄音
+        if: steps.todo.outputs.left != '0'
         run: python tool/zundamon.py vg ${{ matrix.shard }} 6
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.todo.outputs.left != '0'
         with:
           name: zundamon-${{ matrix.shard }}
           path: |
@@ -84,3 +89,20 @@ jobs:
           path: |
             voice
             report
+  collect:
+    # 把錄好的音檔存回 voice-build 分支（out/），不動 main。
+    needs: [zundamon, azure]
+    if: always()
+    runs-on: ubuntu-22.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: voice-build}
+      - uses: actions/download-artifact@v4
+        with: {path: got}
+        continue-on-error: true
+      - run: |
+          mkdir -p out && for d in got/*/; do [ -d "$d" ] && cp -r "$d". out/; done; rm -rf got
+          git config user.name voice-build && git config user.email voice-build@users.noreply.github.com
+          git add out && (git diff --cached --quiet || (git commit -qm "錄音成品 ${{ github.run_id }}" && git push -q origin HEAD:voice-build))

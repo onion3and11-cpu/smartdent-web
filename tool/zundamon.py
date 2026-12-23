@@ -19,7 +19,7 @@ spoken=lambda t: t2s.convert(t.replace(' ','').replace('·','，'))
 lines=json.load(open(os.path.join(HERE,'lines.json'),encoding='utf8'))['zundamon']
 limit=int(os.environ.get('SD_LIMIT') or 0)
 if limit: lines=lines[:limit]
-lines=lines[SHARD::TOTAL]; ear=Ear(); rep=[]
+lines=[l for l in lines if not os.path.exists(os.path.join(OUT,'out','voice','zundamon',l['id']+'.mp3'))][SHARD::TOTAL]; ear=Ear(); rep=[]
 with MhaPatched():
     change_gpt_weights(gpt_path=GPT); change_sovits_weights(sovits_path=SOV)
     for n,l in enumerate(lines):

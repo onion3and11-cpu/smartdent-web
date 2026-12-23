@@ -13,7 +13,7 @@ for(const [id,{name,rate}] of Object.entries(cast)){
  mkdirSync('raw/'+id,{recursive:true})
  for(const [n,line] of lines[id].slice(0,limit).entries()){
   const file='raw/'+id+'/'+line.id+'.wav'
-  if(existsSync(file))continue
+  if(existsSync(file)||existsSync('out/voice/'+id+'/'+line.id+'.mp3'))continue
   const body=`<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="zh-TW"><voice name="${name}"><prosody rate="${rate}">${xml(line.say)}</prosody></voice></speak>`
   for(let turn=1;;turn++){
    const r=await fetch(`https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`,{method:'POST',headers:{'Ocp-Apim-Subscription-Key':key,'Content-Type':'application/ssml+xml','X-Microsoft-OutputFormat':'riff-48khz-16bit-mono-pcm','User-Agent':'SmartDent-voice'},body}).catch(e=>({ok:false,status:0,text:async()=>e.message}))
