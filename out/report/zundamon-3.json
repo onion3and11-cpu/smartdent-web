@@ -1,11 +1,128 @@
 [
 {
 "voice": "zundamon",
-"id": "1vx0hc0ojot",
-"text": "嗨，品妍！",
-"heard": "嗨!敬言!",
-"score": 0.667,
-"sec": 1.24,
-"turns": 13
+"id": "0c239p3jpzi",
+"text": "已經點亮3格",
+"heard": "已經點亮三個",
+"score": 1.0,
+"sec": 1.63,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "2cgxqzetjao",
+"text": "已經點亮9格",
+"heard": "已經點亮酒隔",
+"score": 1.0,
+"sec": 1.54,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0m8q1ozzfua",
+"text": "已經點亮15格",
+"heard": "已经点亮十五个",
+"score": 1.0,
+"sec": 1.61,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "22z3eqrgnq2",
+"text": "已經點亮21格",
+"heard": "已经点亮21格",
+"score": 1.0,
+"sec": 2.66,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1a9zvmj0294",
+"text": "已經點亮27格",
+"heard": "已经点亮27格",
+"score": 1.0,
+"sec": 2.59,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "22l2lyhzsky",
+"text": "已經點亮33格",
+"heard": "已经点亮33格",
+"score": 1.0,
+"sec": 1.91,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "23hoiwc8c05",
+"text": "已經點亮39格",
+"heard": "已经点亮39格",
+"score": 1.0,
+"sec": 2.02,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "18pkflctfy9",
+"text": "已經點亮45格",
+"heard": "已经点亮45格",
+"score": 1.0,
+"sec": 2.06,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "2b55que9frl",
+"text": "已經點亮51格",
+"heard": "已经点量51格",
+"score": 1.0,
+"sec": 1.85,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "0oivujzp60l",
+"text": "已經點亮57格",
+"heard": "已经点亮57个",
+"score": 1.0,
+"sec": 2.18,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "26qdkopfkge",
+"text": "已經點亮63格",
+"heard": "已经点亮63个",
+"score": 1.0,
+"sec": 2.08,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0rxqfvirdsa",
+"text": "拿到了",
+"heard": "拿到了",
+"score": 1.0,
+"sec": 0.96,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1zfhj39tl8x",
+"text": "累積44天",
+"heard": "累计44天",
+"score": 1.0,
+"sec": 1.59,
+"turns": 3
+},
+{
+"voice": "zundamon",
+"id": "13net28rpjj",
+"text": "今天點亮一格了，好棒！",
+"heard": "今天點亮一格了好棒",
+"score": 1.0,
+"sec": 3.19,
+"turns": 3
 }
 ]

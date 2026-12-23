@@ -1,11 +1,128 @@
 [
 {
 "voice": "zundamon",
-"id": "05wmwzkj3vw",
-"text": "嗨，小葵！",
-"heard": "嗨 小葵",
+"id": "2dmn2gy3nu2",
+"text": "已經點亮1格",
+"heard": "已經點亮一個",
 "score": 1.0,
-"sec": 1.66,
-"turns": 5
+"sec": 1.57,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1ibkeqgie0y",
+"text": "已經點亮7格",
+"heard": "已经点亮七格",
+"score": 1.0,
+"sec": 1.62,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "2162g9g3dh3",
+"text": "已經點亮13格",
+"heard": "已经点亮十三个",
+"score": 1.0,
+"sec": 1.79,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0x4hsqts97c",
+"text": "已經點亮19格",
+"heard": "已经点亮十九格",
+"score": 1.0,
+"sec": 1.91,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1x8g0t6fd2e",
+"text": "已經點亮25格",
+"heard": "已经点亮二十五格",
+"score": 1.0,
+"sec": 2.97,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1ynuliuie9p",
+"text": "已經點亮31格",
+"heard": "已经点亮31格",
+"score": 1.0,
+"sec": 1.86,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1r38i7k8c7g",
+"text": "已經點亮37格",
+"heard": "已经点亮三十七格",
+"score": 1.0,
+"sec": 1.95,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "20cd5e8xcjo",
+"text": "已經點亮43格",
+"heard": "已经点亮43格",
+"score": 1.0,
+"sec": 1.91,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "02earaqtdr7",
+"text": "已經點亮49格",
+"heard": "已经点亮49格",
+"score": 1.0,
+"sec": 2.09,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "13godgvzuis",
+"text": "已經點亮55格",
+"heard": "已经点亮五十五个",
+"score": 1.0,
+"sec": 1.91,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0no3obp2uaz",
+"text": "已經點亮61格",
+"heard": "已经点亮61个",
+"score": 1.0,
+"sec": 2.08,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0o5jet4av94",
+"text": "我的66天",
+"heard": "我的66天",
+"score": 1.0,
+"sec": 1.46,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "1tm3oboli8t",
+"text": "連續7天",
+"heard": "連續七天",
+"score": 1.0,
+"sec": 1.18,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1scy6rdnghw",
+"text": "早上刷好了！",
+"heard": "早上刷好了",
+"score": 1.0,
+"sec": 1.12,
+"turns": 3
 }
 ]

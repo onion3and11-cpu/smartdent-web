@@ -1,11 +1,128 @@
 [
 {
 "voice": "zundamon",
-"id": "26mljtilin8",
-"text": "今日家庭摘要",
-"heard": "请日家停摘药",
-"score": 0.833,
-"sec": 1.5,
+"id": "22loyl2dlr2",
+"text": "已經點亮5格",
+"heard": "已經點亮五格",
+"score": 1.0,
+"sec": 1.71,
+"turns": 4
+},
+{
+"voice": "zundamon",
+"id": "2cto1an8kj4",
+"text": "已經點亮11格",
+"heard": "已经点亮十一个",
+"score": 1.0,
+"sec": 1.89,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "2a59eeizsrx",
+"text": "已經點亮17格",
+"heard": "已经点亮17格",
+"score": 1.0,
+"sec": 2.06,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0o0audq4nhj",
+"text": "已經點亮23格",
+"heard": "已经点亮二十三个",
+"score": 1.0,
+"sec": 2.46,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "16jgy99ojmo",
+"text": "已經點亮29格",
+"heard": "已经点亮 29 格",
+"score": 1.0,
+"sec": 2.74,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "262bcv2kz5c",
+"text": "已經點亮35格",
+"heard": "已经点亮三十五格",
+"score": 1.0,
+"sec": 2.12,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "2408vo770ys",
+"text": "已經點亮41格",
+"heard": "已经点亮41格",
+"score": 1.0,
+"sec": 1.86,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1mxrqc7onpw",
+"text": "已經點亮47格",
+"heard": "已经点亮47个",
+"score": 1.0,
+"sec": 2.02,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "28r1tbsxh2x",
+"text": "已經點亮53格",
+"heard": "已经点亮53格",
+"score": 1.0,
+"sec": 2.01,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0bukpd848gz",
+"text": "已經點亮59格",
+"heard": "已经点亮59格",
+"score": 1.0,
+"sec": 2.01,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1vbrfwc659k",
+"text": "已經點亮65格",
+"heard": "已经点亮65格",
+"score": 1.0,
+"sec": 1.98,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "2bk4x4lkarj",
+"text": "早晚都刷",
+"heard": "早晚都刷",
+"score": 1.0,
+"sec": 1.05,
+"turns": 10
+},
+{
+"voice": "zundamon",
+"id": "2cieqy7puf4",
+"text": "從今天開始，和牙寶一起刷牙吧！",
+"heard": "從今天開始和牙堡一起刷牙吧",
+"score": 1.0,
+"sec": 2.92,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "159e1qmlyas",
+"text": "66格全部點亮了，你好厲害！",
+"heard": "六十六,格全部點亮了你好厲害",
+"score": 1.0,
+"sec": 4.38,
 "turns": 2
 }
 ]

@@ -1,20 +1,128 @@
 [
 {
 "voice": "zundamon",
-"id": "1oix7bfgopk",
-"text": "刷完囉，辛苦了！",
-"heard": "刷完了辛苦了",
-"score": 0.833,
-"sec": 2.15,
+"id": "08yuaaxsb1j",
+"text": "已經點亮0格",
+"heard": "已经点亮铃隔",
+"score": 1.0,
+"sec": 1.54,
 "turns": 1
 },
 {
 "voice": "zundamon",
-"id": "0fj8d4bp0n6",
-"text": "去試刷",
-"heard": "去世了",
-"score": 0.667,
-"sec": 0.82,
+"id": "2a4j5ibubwi",
+"text": "已經點亮6格",
+"heard": "已经点亮六格",
+"score": 1.0,
+"sec": 1.7,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0tspvwr7ff8",
+"text": "已經點亮12格",
+"heard": "已经点亮12个",
+"score": 1.0,
+"sec": 1.72,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "225gs99t43d",
+"text": "已經點亮18格",
+"heard": "已经点亮十八格",
+"score": 1.0,
+"sec": 1.86,
 "turns": 2
+},
+{
+"voice": "zundamon",
+"id": "1rh3vlsbngc",
+"text": "已經點亮24格",
+"heard": "已经点亮24格",
+"score": 1.0,
+"sec": 2.58,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "28h6zga5t8d",
+"text": "已經點亮30格",
+"heard": "已经点亮三十个",
+"score": 1.0,
+"sec": 1.84,
+"turns": 2
+},
+{
+"voice": "zundamon",
+"id": "1bl3yu0o7uf",
+"text": "已經點亮36格",
+"heard": "已经点亮三十六格",
+"score": 1.0,
+"sec": 2.09,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "284tm82j4zg",
+"text": "已經點亮42格",
+"heard": "已经点亮42格",
+"score": 1.0,
+"sec": 1.98,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "0ih279cm7qo",
+"text": "已經點亮48格",
+"heard": "已经点亮48个",
+"score": 1.0,
+"sec": 2.08,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "01pd7m6wsa6",
+"text": "已經點亮54格",
+"heard": "已经点亮54格",
+"score": 1.0,
+"sec": 2.02,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "29q7xqzt8je",
+"text": "已經點亮60格",
+"heard": "已经点亮六十个",
+"score": 1.0,
+"sec": 1.94,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1ghqtbsmvz3",
+"text": "已經點亮66格",
+"heard": "已经点亮66格",
+"score": 1.0,
+"sec": 2.05,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "2d4t2ovj93z",
+"text": "六區到齊",
+"heard": "6去到7",
+"score": 1.0,
+"sec": 1.12,
+"turns": 1
+},
+{
+"voice": "zundamon",
+"id": "1xwxgeycpri",
+"text": "早上和晚上都刷，就能點亮一格！",
+"heard": "早上和晚上都刷就能点亮一格",
+"score": 1.0,
+"sec": 3.34,
+"turns": 1
 }
 ]
