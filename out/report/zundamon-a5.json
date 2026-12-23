@@ -181,15 +181,6 @@
 },
 {
 "voice": "zundamon",
-"id": "05wmwzkj3vw",
-"text": "嗨，小葵！",
-"heard": "蛤 小鬼",
-"score": 0.333,
-"sec": 1.42,
-"turns": 1
-},
-{
-"voice": "zundamon",
 "id": "1akrxodjo1m",
 "text": "牙寶小教室",
 "heard": "牙包小教室",
@@ -262,15 +253,6 @@
 },
 {
 "voice": "zundamon",
-"id": "0kfz3rortu2",
-"text": "練習分區刷牙",
-"heard": "演习分去刷牙",
-"score": 0.833,
-"sec": 1.62,
-"turns": 2
-},
-{
-"voice": "zundamon",
 "id": "27zv1pez3e0",
 "text": "我的刷牙時間",
 "heard": "我的刷牙時間",
@@ -334,15 +316,6 @@
 },
 {
 "voice": "zundamon",
-"id": "1rvwuncdr4n",
-"text": "今天想練什麼？",
-"heard": "今天想念什么",
-"score": 0.833,
-"sec": 1.46,
-"turns": 1
-},
-{
-"voice": "zundamon",
 "id": "1zz5uexflz6",
 "text": "總時間與各區秒數取自帳號裡已儲存的紀錄（含六區手動計時）",
 "heard": "总时间与歌曲描述曲子帐号里已储存的记录韩柳曲手动计时",
@@ -358,15 +331,6 @@
 "score": 0.875,
 "sec": 1.61,
 "turns": 1
-},
-{
-"voice": "zundamon",
-"id": "26mljtilin8",
-"text": "今日家庭摘要",
-"heard": "今日家庭加油",
-"score": 0.667,
-"sec": 1.6,
-"turns": 5
 },
 {
 "voice": "zundamon",
@@ -529,15 +493,6 @@
 "score": 1.0,
 "sec": 1.05,
 "turns": 2
-},
-{
-"voice": "zundamon",
-"id": "0fj8d4bp0n6",
-"text": "去試刷",
-"heard": "去世酸",
-"score": 0.667,
-"sec": 0.94,
-"turns": 4
 },
 {
 "voice": "zundamon",

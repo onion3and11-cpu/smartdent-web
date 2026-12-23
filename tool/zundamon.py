@@ -24,9 +24,11 @@ with MhaPatched():
     change_gpt_weights(gpt_path=GPT); change_sovits_weights(sovits_path=SOV)
     for n,l in enumerate(lines):
         ref=os.path.join(ROOT,'reference',REF.get(l['tone'],REF[''])); best=None; size=len(l['text'])
-        for turn in range(6):
+        for turn in range(int(os.environ.get('SD_TURNS') or 6)):
             seed=1000+turn*7919; random.seed(seed); np.random.seed(seed); torch.manual_seed(seed)
-            try: sr,a=list(get_tts_wav(ref_wav_path=ref,prompt_text=REF_TEXT,prompt_language='Japanese',text=spoken(l['say']),text_language='Chinese',top_k=15,top_p=.9 if turn%2 else 1,temperature=.7 if turn%2 else .9))[-1]
+            say=spoken(l['say'])
+            if size<=8 and turn%3: say='，'+say if turn%3==2 else say.rstrip('。')+'！'
+            try: sr,a=list(get_tts_wav(ref_wav_path=ref,prompt_text=REF_TEXT,prompt_language='Japanese',text=say,text_language='Chinese',top_k=15,top_p=.9 if turn%2 else 1,temperature=.7 if turn%2 else .9))[-1]
             except Exception as e: print('ERR',l['text'],repr(e)[:200],flush=True); continue
             a=a.astype(np.float32)/32768; tmp=os.path.join(OUT,'tmp',l['id']+'.mp3'); sec=save(a,sr,tmp); heard=ear.hear(tmp); score=close(l['text'],heard)
             pace=size/max(sec-.2,.1); fit=score-(.25 if pace<1.8 or pace>9.5 else 0)

@@ -46,15 +46,6 @@
 },
 {
 "voice": "zundamon",
-"id": "1oix7bfgopk",
-"text": "刷完囉，辛苦了！",
-"heard": "下完了 辛苦了",
-"score": 0.667,
-"sec": 1.88,
-"turns": 2
-},
-{
-"voice": "zundamon",
 "id": "0mijphub2zv",
 "text": "接下來是左上後牙，內側，慢慢刷就好",
 "heard": "接下來是左上後牙內側慢慢刷就好",
@@ -249,15 +240,6 @@
 "heard": "耍牙方式左上後牙上排前牙右上後牙左下後牙下排前牙右下後牙",
 "score": 1.0,
 "sec": 7.62,
-"turns": 1
-},
-{
-"voice": "zundamon",
-"id": "29fsm8x3l3z",
-"text": "牙刷",
-"heard": "啞售",
-"score": 0.5,
-"sec": 0.82,
 "turns": 1
 },
 {

@@ -1,15 +1,6 @@
 [
 {
 "voice": "zundamon",
-"id": "15ncy96t6wk",
-"text": "左上後牙，刷刷刷！",
-"heard": "左上后呀耍耍耍耍",
-"score": 0.875,
-"sec": 2.09,
-"turns": 6
-},
-{
-"voice": "zundamon",
 "id": "0b147qj01p5",
 "text": "上排前牙，刷刷刷！",
 "heard": "上排牵牙刷刷刷",
@@ -205,15 +196,6 @@
 "score": 0.962,
 "sec": 6.32,
 "turns": 1
-},
-{
-"voice": "zundamon",
-"id": "06wso1j0206",
-"text": "看進度",
-"heard": "韓進度",
-"score": 0.667,
-"sec": 0.98,
-"turns": 2
 },
 {
 "voice": "zundamon",

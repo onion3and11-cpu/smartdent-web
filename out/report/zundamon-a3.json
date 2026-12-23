@@ -217,15 +217,6 @@
 },
 {
 "voice": "zundamon",
-"id": "1hty4s0wk03",
-"text": "刷牙",
-"heard": "说呀",
-"score": 0.5,
-"sec": 0.73,
-"turns": 1
-},
-{
-"voice": "zundamon",
 "id": "04q9aejexm3",
 "text": "刷完後，請大人一起記下時間",
 "heard": "稍晚后,请大人一起记下时间",
@@ -244,15 +235,6 @@
 },
 {
 "voice": "zundamon",
-"id": "0y37fg871p7",
-"text": "今日",
-"heard": "進入",
-"score": 0.5,
-"sec": 1.1,
-"turns": 5
-},
-{
-"voice": "zundamon",
 "id": "07gaeixcttt",
 "text": "個人檔案及設定",
 "heard": "个人档案及设定",
@@ -268,15 +250,6 @@
 "score": 1.0,
 "sec": 1.62,
 "turns": 2
-},
-{
-"voice": "zundamon",
-"id": "166qwoa058q",
-"text": "分鐘",
-"heard": "喧囂",
-"score": 0.0,
-"sec": 0.8,
-"turns": 1
 },
 {
 "voice": "zundamon",
@@ -303,15 +276,6 @@
 "heard": "早上晚上各一刻",
 "score": 1.0,
 "sec": 1.71,
-"turns": 1
-},
-{
-"voice": "zundamon",
-"id": "1f3llvsnb75",
-"text": "已排好六區",
-"heard": "一二好六七",
-"score": 0.6,
-"sec": 1.38,
 "turns": 1
 },
 {
@@ -475,15 +439,6 @@
 "score": 1.0,
 "sec": 1.12,
 "turns": 4
-},
-{
-"voice": "zundamon",
-"id": "00gnycitsb5",
-"text": "返回家庭摘要",
-"heard": "把回家停摘要",
-"score": 0.833,
-"sec": 1.44,
-"turns": 2
 },
 {
 "voice": "zundamon",

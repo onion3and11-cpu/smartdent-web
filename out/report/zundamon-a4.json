@@ -28,15 +28,6 @@
 },
 {
 "voice": "zundamon",
-"id": "09mi54dqgod",
-"text": "下排前牙",
-"heard": "下白前衙",
-"score": 0.75,
-"sec": 1.36,
-"turns": 2
-},
-{
-"voice": "zundamon",
 "id": "1682hllgacs",
 "text": "右下後牙，外側，刷刷刷！",
 "heard": "右下厚牙外側刷刷刷",
@@ -187,15 +178,6 @@
 "score": 1.0,
 "sec": 1.68,
 "turns": 5
-},
-{
-"voice": "zundamon",
-"id": "1zvk2vesz1h",
-"text": "等你來刷",
-"heard": "等你来删",
-"score": 0.75,
-"sec": 0.94,
-"turns": 1
 },
 {
 "voice": "zundamon",
@@ -370,15 +352,6 @@
 },
 {
 "voice": "zundamon",
-"id": "2e7ltg2bave",
-"text": "更新家庭摘要",
-"heard": "更新家听着哟",
-"score": 0.667,
-"sec": 1.87,
-"turns": 1
-},
-{
-"voice": "zundamon",
 "id": "0ihfkjm3w8a",
 "text": "儲存提醒",
 "heard": "储存提醒",
@@ -502,15 +475,6 @@
 "score": 1.0,
 "sec": 2.12,
 "turns": 4
-},
-{
-"voice": "zundamon",
-"id": "0ektho5iscu",
-"text": "刷牙教室",
-"heard": "傻牙教室",
-"score": 0.75,
-"sec": 1.08,
-"turns": 1
 },
 {
 "voice": "zundamon",

@@ -217,24 +217,6 @@
 },
 {
 "voice": "zundamon",
-"id": "1prvy3muz9q",
-"text": "首頁",
-"heard": "小夜",
-"score": 0.5,
-"sec": 0.76,
-"turns": 1
-},
-{
-"voice": "zundamon",
-"id": "1vx0hc0ojot",
-"text": "嗨，品妍！",
-"heard": "哼 品言",
-"score": 0.667,
-"sec": 1.46,
-"turns": 4
-},
-{
-"voice": "zundamon",
 "id": "0gu0ga1lwbu",
 "text": "已刷牙",
 "heard": "以刷牙",
@@ -313,15 +295,6 @@
 "score": 0.85,
 "sec": 4.16,
 "turns": 1
-},
-{
-"voice": "zundamon",
-"id": "0n5nr157fzk",
-"text": "預設順序",
-"heard": "一切順序",
-"score": 0.5,
-"sec": 1.11,
-"turns": 4
 },
 {
 "voice": "zundamon",
