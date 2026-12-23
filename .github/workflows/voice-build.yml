@@ -30,7 +30,7 @@ jobs:
           pip install -q torch==2.1.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "numpy==1.23.5" scipy==1.11.4 librosa==0.9.2 numba==0.56.4 pytorch-lightning==2.1.4 transformers==4.38.2 "huggingface_hub<0.30" \
             onnxruntime==1.16.3 cn2an pypinyin pyopenjtalk==0.4.1 g2p_en jieba jieba_fast wordsegment rotary_embedding_torch==0.6.4 ToJyutping g2pk2 ko_pron \
-            opencc-python-reimplemented faster-whisper==1.0.3 soundfile ffmpeg-python chardet psutil PyYAML einops resampy "setuptools<70" py3langid inflect nltk ./vg/LangSegment-0.3.5
+            opencc-python-reimplemented faster-whisper==1.0.3 soundfile ffmpeg-python chardet psutil PyYAML einops resampy "setuptools<70" py3langid inflect nltk "matplotlib==3.8.4" "pandas==2.0.3" requests tqdm ./vg/LangSegment-0.3.5
           python - <<'P'
           from huggingface_hub import snapshot_download
           g='vg/GPT-SoVITS/'
