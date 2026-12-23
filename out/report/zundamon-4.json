@@ -1,29 +1,11 @@
 [
 {
 "voice": "zundamon",
-"id": "1zvk2vesz1h",
-"text": "等你來刷",
-"heard": "等你来刷",
+"id": "0y37fg871p7",
+"text": "今日",
+"heard": "今日",
 "score": 1.0,
-"sec": 0.96,
-"turns": 5
-},
-{
-"voice": "zundamon",
-"id": "29fsm8x3l3z",
-"text": "牙刷",
-"heard": "牙刷",
-"score": 1.0,
-"sec": 0.74,
+"sec": 0.93,
 "turns": 12
-},
-{
-"voice": "zundamon",
-"id": "26mljtilin8",
-"text": "今日家庭摘要",
-"heard": "今日家庭加油",
-"score": 0.667,
-"sec": 1.44,
-"turns": 6
 }
 ]

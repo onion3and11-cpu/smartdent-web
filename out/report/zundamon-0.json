@@ -1,38 +1,20 @@
 [
 {
 "voice": "zundamon",
-"id": "15ncy96t6wk",
-"text": "左上後牙，刷刷刷！",
-"heard": "左上后呀刷刷刷",
-"score": 1.0,
-"sec": 2.24,
-"turns": 10
+"id": "1oix7bfgopk",
+"text": "刷完囉，辛苦了！",
+"heard": "刷完了辛苦了",
+"score": 0.833,
+"sec": 2.15,
+"turns": 1
 },
 {
 "voice": "zundamon",
-"id": "1prvy3muz9q",
-"text": "首頁",
-"heard": "首页",
-"score": 1.0,
-"sec": 0.71,
+"id": "0fj8d4bp0n6",
+"text": "去試刷",
+"heard": "去世了",
+"score": 0.667,
+"sec": 0.82,
 "turns": 2
-},
-{
-"voice": "zundamon",
-"id": "166qwoa058q",
-"text": "分鐘",
-"heard": "分中",
-"score": 1.0,
-"sec": 1.59,
-"turns": 5
-},
-{
-"voice": "zundamon",
-"id": "00gnycitsb5",
-"text": "返回家庭摘要",
-"heard": "返回家停摘药",
-"score": 1.0,
-"sec": 1.42,
-"turns": 10
 }
 ]

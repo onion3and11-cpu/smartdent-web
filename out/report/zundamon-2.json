@@ -1,38 +1,11 @@
 [
 {
 "voice": "zundamon",
-"id": "1oix7bfgopk",
-"text": "刷完囉，辛苦了！",
-"heard": "笑完了?辛苦了",
-"score": 0.667,
-"sec": 1.88,
-"turns": 2
-},
-{
-"voice": "zundamon",
-"id": "1vx0hc0ojot",
-"text": "嗨，品妍！",
-"heard": "哼 品言",
-"score": 0.667,
-"sec": 1.46,
-"turns": 4
-},
-{
-"voice": "zundamon",
-"id": "0n5nr157fzk",
-"text": "預設順序",
-"heard": "御舍順序",
+"id": "06wso1j0206",
+"text": "看進度",
+"heard": "看進度",
 "score": 1.0,
-"sec": 1.41,
-"turns": 3
-},
-{
-"voice": "zundamon",
-"id": "0fj8d4bp0n6",
-"text": "去試刷",
-"heard": "去试试",
-"score": 0.667,
-"sec": 0.89,
-"turns": 2
+"sec": 0.97,
+"turns": 1
 }
 ]

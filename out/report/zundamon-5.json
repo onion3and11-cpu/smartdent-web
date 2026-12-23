@@ -1,29 +1,11 @@
 [
 {
 "voice": "zundamon",
-"id": "06wso1j0206",
-"text": "看進度",
-"heard": "看精度",
-"score": 0.667,
-"sec": 0.92,
-"turns": 3
-},
-{
-"voice": "zundamon",
-"id": "0kfz3rortu2",
-"text": "練習分區刷牙",
-"heard": "练习分区刷牙",
-"score": 1.0,
-"sec": 1.73,
-"turns": 2
-},
-{
-"voice": "zundamon",
-"id": "2e7ltg2bave",
-"text": "更新家庭摘要",
-"heard": "更新家庭摘用",
+"id": "26mljtilin8",
+"text": "今日家庭摘要",
+"heard": "请日家停摘药",
 "score": 0.833,
-"sec": 1.57,
-"turns": 12
+"sec": 1.5,
+"turns": 2
 }
 ]

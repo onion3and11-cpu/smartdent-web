@@ -1,29 +1,11 @@
 [
 {
 "voice": "zundamon",
-"id": "05wmwzkj3vw",
-"text": "嗨，小葵！",
-"heard": "蛤 小鬼",
-"score": 0.333,
-"sec": 1.42,
-"turns": 1
-},
-{
-"voice": "zundamon",
-"id": "0y37fg871p7",
-"text": "今日",
-"heard": "晴日",
-"score": 0.5,
-"sec": 0.81,
-"turns": 2
-},
-{
-"voice": "zundamon",
-"id": "1rvwuncdr4n",
-"text": "今天想練什麼？",
-"heard": "今天想练什么",
-"score": 1.0,
-"sec": 1.38,
-"turns": 7
+"id": "1vx0hc0ojot",
+"text": "嗨，品妍！",
+"heard": "嗨!敬言!",
+"score": 0.667,
+"sec": 1.24,
+"turns": 13
 }
 ]
