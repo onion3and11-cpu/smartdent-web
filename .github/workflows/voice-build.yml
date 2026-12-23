@@ -1,0 +1,85 @@
+# 錄製 SmartDent 的固定台詞。只在 voice-build 分支執行，不影響網站。
+# 需要的 Secrets：SD_AZURE_KEY（Azure 語音資源金鑰）、SD_AZURE_REGION（區域代號，例如 eastasia）
+name: voice-build
+on:
+  push:
+    branches: [voice-build]
+permissions:
+  contents: read
+concurrency:
+  group: voice-build
+  cancel-in-progress: true
+env:
+  SD_LIMIT: '6'
+jobs:
+  zundamon:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.10'}
+      - name: 下載 Voiceger 與模型
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg cmake libsndfile1
+          GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/zunzun999/voiceger_v2 vg
+          pip install -q torch==2.1.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "numpy==1.23.5" scipy==1.11.4 librosa==0.9.2 numba==0.56.4 pytorch-lightning==2.1.4 transformers==4.38.2 "huggingface_hub<0.30" \
+            onnxruntime==1.16.3 cn2an pypinyin pyopenjtalk==0.4.1 g2p_en jieba jieba_fast wordsegment rotary_embedding_torch==0.6.4 ToJyutping g2pk2 ko_pron \
+            opencc-python-reimplemented faster-whisper==1.0.3 soundfile ffmpeg-python chardet psutil PyYAML einops resampy "setuptools<70" py3langid inflect nltk ./vg/LangSegment-0.3.5
+          python - <<'P'
+          from huggingface_hub import snapshot_download
+          g='vg/GPT-SoVITS/'
+          snapshot_download('lj1995/GPT-SoVITS',local_dir=g+'GPT_SoVITS/pretrained_models',allow_patterns=['chinese-hubert-base/*','chinese-roberta-wwm-ext-large/*'])
+          snapshot_download('zunzunpj/zundamon_GPT-SoVITS',local_dir=g,allow_patterns=['GPT_weights_v2/zudamon_style_1-e15.ckpt','SoVITS_weights_v2/zudamon_style_1_e8_s96.pth'])
+          import nltk; [nltk.download(x) for x in ('averaged_perceptron_tagger','averaged_perceptron_tagger_eng','cmudict')]
+          P
+          curl -fsSL --retry 5 -o g2pw.zip https://paddlespeech.bj.bcebos.com/Parakeet/released_models/g2p/G2PWModel_1.1.zip
+          unzip -q g2pw.zip -d vg/GPT-SoVITS/GPT_SoVITS/text && mv vg/GPT-SoVITS/GPT_SoVITS/text/G2PWModel_1.1 vg/GPT-SoVITS/GPT_SoVITS/text/G2PWModel
+      - name: 錄音
+        run: python tool/zundamon.py vg ${{ matrix.shard }} 6
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: zundamon-${{ matrix.shard }}
+          path: |
+            voice/zundamon
+            report
+          if-no-files-found: warn
+  azure:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 24}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.10'}
+      - name: 確認金鑰
+        id: key
+        env:
+          SD_AZURE_KEY: ${{ secrets.SD_AZURE_KEY }}
+        run: if [ -n "$SD_AZURE_KEY" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "::notice::尚未設定 SD_AZURE_KEY，略過 Azure 錄音"; fi
+      - name: 錄音
+        if: steps.key.outputs.ok
+        env:
+          SD_AZURE_KEY: ${{ secrets.SD_AZURE_KEY }}
+          SD_AZURE_REGION: ${{ secrets.SD_AZURE_REGION }}
+        run: node tool/azure.mjs
+      - name: 修剪與檢查
+        if: steps.key.outputs.ok
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy soundfile pypinyin faster-whisper
+          python tool/polish.py
+      - uses: actions/upload-artifact@v4
+        if: steps.key.outputs.ok
+        with:
+          name: azure
+          path: |
+            voice
+            report
