@@ -25,8 +25,10 @@ with MhaPatched():
     for n,l in enumerate(lines):
         ref=os.path.join(ROOT,'reference',REF.get(l['tone'],REF[''])); best=None; size=len(l['text'])
         for turn in range(int(os.environ.get('SD_TURNS') or 6)):
-            seed=1000+turn*7919; random.seed(seed); np.random.seed(seed); torch.manual_seed(seed)
+            seed=int(os.environ.get('SD_SEED') or 1000)+turn*7919; random.seed(seed); np.random.seed(seed); torch.manual_seed(seed)
             say=spoken(l['say'])
+            if turn%4==3: ref=os.path.join(ROOT,'reference',REF['gentle'])
+            else: ref=os.path.join(ROOT,'reference',REF.get(l['tone'],REF['']))
             if size<=8 and turn%3: say='，'+say if turn%3==2 else say.rstrip('。')+'！'
             try: sr,a=list(get_tts_wav(ref_wav_path=ref,prompt_text=REF_TEXT,prompt_language='Japanese',text=say,text_language='Chinese',top_k=15,top_p=.9 if turn%2 else 1,temperature=.7 if turn%2 else .9))[-1]
             except Exception as e: print('ERR',l['text'],repr(e)[:200],flush=True); continue

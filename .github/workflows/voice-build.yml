@@ -11,7 +11,8 @@ concurrency:
   cancel-in-progress: true
 env:
   SD_LIMIT: '0'
-  SD_TURNS: '18'
+  SD_TURNS: '28'
+  SD_SEED: '50021'
 jobs:
   zundamon:
     runs-on: ubuntu-22.04
