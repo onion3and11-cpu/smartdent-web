@@ -38,8 +38,9 @@ jobs:
           snapshot_download('zunzunpj/zundamon_GPT-SoVITS',local_dir=g,allow_patterns=['GPT_weights_v2/zudamon_style_1-e15.ckpt','SoVITS_weights_v2/zudamon_style_1_e8_s96.pth'])
           import nltk; [nltk.download(x) for x in ('averaged_perceptron_tagger','averaged_perceptron_tagger_eng','cmudict')]
           P
-          curl -fsSL --retry 5 -o g2pw.zip https://paddlespeech.bj.bcebos.com/Parakeet/released_models/g2p/G2PWModel_1.1.zip
-          unzip -q g2pw.zip -d vg/GPT-SoVITS/GPT_SoVITS/text && mv vg/GPT-SoVITS/GPT_SoVITS/text/G2PWModel_1.1 vg/GPT-SoVITS/GPT_SoVITS/text/G2PWModel
+          # 網址取自 GPT-SoVITS 官方 install.sh
+          curl -fsSL --retry 5 -o g2pw.zip https://huggingface.co/XXXXRT/GPT-SoVITS-Pretrained/resolve/main/G2PWModel.zip
+          unzip -q -o g2pw.zip -d vg/GPT-SoVITS/GPT_SoVITS/text && ls vg/GPT-SoVITS/GPT_SoVITS/text/G2PWModel
       - name: 錄音
         run: python tool/zundamon.py vg ${{ matrix.shard }} 6
       - uses: actions/upload-artifact@v4
